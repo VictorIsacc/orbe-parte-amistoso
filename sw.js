@@ -2,12 +2,13 @@
 
 const scope = new URL(self.registration.scope);
 const cachePrefix = 'es.orbe.parteamistoso:pwa:' + encodeURIComponent(scope.href) + ':';
-const cacheName = cachePrefix + 'v2';
+const cacheName = cachePrefix + 'v3';
 const indexUrl = new URL('index.html', scope).href;
 const shell = [
   'index.html',
   'manifest.webmanifest',
   'pwa.js',
+  'pasos.js',
   'icon-192.png',
   'icon-512.png',
   'icon-maskable-512.png'
