@@ -2,7 +2,7 @@
 
 const scope = new URL(self.registration.scope);
 const cachePrefix = 'es.orbe.parteamistoso:pwa:' + encodeURIComponent(scope.href) + ':';
-const cacheName = cachePrefix + 'v3';
+const cacheName = cachePrefix + 'v4';
 const indexUrl = new URL('index.html', scope).href;
 const shell = [
   'index.html',
