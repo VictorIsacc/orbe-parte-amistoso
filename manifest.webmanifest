@@ -1,0 +1,16 @@
+{
+  "id": "/orbe-parte-amistoso/app-orbe-parte-amistoso",
+  "name": "Orbe Parte Amistoso",
+  "short_name": "Orbe Parte",
+  "lang": "es",
+  "start_url": "/orbe-parte-amistoso/",
+  "scope": "/orbe-parte-amistoso/",
+  "display": "standalone",
+  "background_color": "#edf2f7",
+  "theme_color": "#0a1731",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
